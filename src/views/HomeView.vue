@@ -43,6 +43,8 @@
                 </div>
             </section>
 
+            <div class="custom-class">Haloo</div>
+
             <footer class="text-center text-slate-400 text-sm mt-12 pb-8">
                 Built with Vue 3 & Tailwind CSS v4
             </footer>
@@ -50,6 +52,12 @@
     </div>
 </template>
 
-<style scoped src="@/assets/home.css"></style>
-<!-- <style scoped src="@/assets/home-v2.css"></style> -->
-<!-- <style scoped src="@/assets/home-v3.css"></style> -->
+<style scoped>
+/* @import "@/assets/home.css"; */
+/* @import "@/assets/home-v2.css"; */
+@import "@/assets/home-v3.css";
+
+.custom-class {
+    @apply text-3xl font-bold text-stone-800 mb-6 leading-snug;
+}
+</style>
